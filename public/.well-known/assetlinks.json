@@ -1,0 +1,9 @@
+[{
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kasifali.androidtest",
+      "sha256_cert_fingerprints": ["A5:D1:56:65:07:5D:FF:DA:6D:FA:B3:FF:4E:E8:59:9F:2F:8F:E2:C0:9B:C1:05:07:C3:4A:BD:DF:7A:02:D8:79"]
+    }
+  }]
+
